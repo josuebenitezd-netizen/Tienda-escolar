@@ -10,10 +10,9 @@ class Program
 
     static void Main()
     {
-        // 3 objetos válidos
-        var Q1 = new Producto("Cartulina", 2.50m, 20);
-        var Q2 = new Producto("Marcadores", 0.75m, 50);
-        var Q3 = new Producto("Hojas de maquinilla", 0.50m, 5);
+       var Q1 = new Producto("Cartulina", 100m, 20);
+       var Q2 = new Producto("Marcadores", 75m, 50);
+       var Q3 = new Producto("Hojas de maquinilla", 50m, 5);
 
         Console.WriteLine("--- Productos ---");
         Q1.MostrarInformacion();
@@ -22,7 +21,7 @@ class Program
 
         
         int cantidad;
-        Console.Write("\n¿Cuántos cuadernos desea comprar?: ");
+        Console.Write("\n¿Que producto desea comprar?: ");
         while (!int.TryParse(Console.ReadLine(), out cantidad) || cantidad <= 0)
         {
             Console.WriteLine("Estimado/a, debe ingresar un número entero mayor que cero.");
