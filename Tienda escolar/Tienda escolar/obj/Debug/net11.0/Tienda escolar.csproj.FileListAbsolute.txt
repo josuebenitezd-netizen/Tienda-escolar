@@ -1,0 +1,16 @@
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\bin\Debug\net11.0\Tienda escolar.exe
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\bin\Debug\net11.0\Tienda escolar.deps.json
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\bin\Debug\net11.0\Tienda escolar.runtimeconfig.json
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\bin\Debug\net11.0\Tienda escolar.runtimeconfig.dev.json
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\bin\Debug\net11.0\Tienda escolar.dll
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\bin\Debug\net11.0\Tienda escolar.pdb
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\Tienda escolar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\Tienda escolar.AssemblyInfoInputs.cache
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\Tienda escolar.AssemblyInfo.cs
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\Tienda escolar.csproj.CoreCompileInputs.cache
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\Tienda escolar.dll
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\refint\Tienda escolar.dll
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\Tienda escolar.pdb
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\Tienda escolar.genruntimeconfig.cache
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\ref\Tienda escolar.dll
+C:\Users\josue\source\repos\Practica Final De Poo\Tienda escolar\Tienda escolar\obj\Debug\net11.0\Tienda e.F5885C68.Up2Date
