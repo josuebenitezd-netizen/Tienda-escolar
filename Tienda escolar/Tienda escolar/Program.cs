@@ -20,7 +20,7 @@ class Program
         Q2.MostrarInformacion();
         Q3.MostrarInformacion();
 
-        // El usuario ingresa un valor: se repite hasta que sea un entero mayor que cero
+        
         int cantidad;
         Console.Write("\n¿Cuántos cuadernos desea comprar?: ");
         while (!int.TryParse(Console.ReadLine(), out cantidad) || cantidad <= 0)
@@ -32,7 +32,7 @@ class Program
         Probar(() => Q1.Vender(cantidad));
         Q1.MostrarInformacion();
 
-        // 3 casos inválidos
+    
         Console.WriteLine("\n--- Casos inválidos ---");
         Probar(() => new Producto("Regla", -3m, 10));
         Probar(() => new Producto("", 1m, 10));
